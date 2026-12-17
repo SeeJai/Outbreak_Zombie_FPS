@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 834" width="1200" height="834" font-family="Arial, Helvetica, sans-serif">
+<title>CastleLand starting positions and ammunition locations</title>
+<desc>Overhead plot with positive X up and positive Y right. Both enemy spawns are behind the starting direction at yaw zero. Crate index 3 near the gate is excluded by the original random selection.</desc>
+<defs>
+  <pattern id="grid" patternUnits="userSpaceOnUse" x="60" y="128" width="55" height="55">
+    <path d="M0 55V0H55" stroke="#2b424a" stroke-width="1.4" fill="none"/>
+  </pattern>
+  <clipPath id="bounds"><rect x="60" y="128" width="715" height="660"/></clipPath>
+</defs>
+<rect width="1200" height="834" fill="#0d181e"/>
+<rect x="60" y="128" width="715" height="660" fill="#13232a"/>
+<rect x="60" y="128" width="715" height="660" fill="url(#grid)" stroke="#375059"/>
+<text x="60" y="43" font-size="15" fill="#64eddb" font-weight="700" letter-spacing="2.2">OUTBREAK   /   LEVEL DESIGN</text>
+<text x="58" y="94" font-size="46" fill="#edf6fa" font-weight="700" >CastleLand</text>
+<text x="773" y="91" font-size="21" fill="#aec1c9" font-weight="500" text-anchor="end">Spawn and supply positions</text>
+<text x="819" y="91" font-size="15" fill="#ffd16b" font-weight="700" letter-spacing="2.2">PLAYTEST   /   01</text>
+<g clip-path="url(#bounds)">
+<path fill="none" stroke="#54717a" stroke-width="5.5" stroke-linecap="square" d="M59 679h.1 M61 539h.1 M69 578h.1 M71 522h.1 M81 696h.1 M82 504h.1 M91 487h.1 M95 714h.1 M98 716h.1 M100 716h.1 M105 478h.1 M106 478h.1 M113 723h.1 M116 724h.1 M118 725h.1 M123 468h.1 M141 458h.1 M142 726h.1 M159 448h.1 M170 390h.1 M171 416h.1 M171 726h.1 M171 728h.1 M171 729h.1 M173 370h.1 M174 370h.1 M176 324h.1 M176 392h.1 M177 350h.1 M177 442h.1 M178 350h.1 M188 724h.1 M189 737h.1 M189 738h.1 M190 734h.1 M193 713h.1 M196 418h.1 M196 440h.1 M197 418h.1 M197 441h.1 M199 313h.1 M201 314h.1 M204 313h.1 M206 747h.1 M207 747h.1 M216 415h.1 M217 415h.1 M217 440h.1 M220 312h.1 M220 314h.1 M221 314h.1 M224 313h.1 M226 748h.1 M236 412h.1 M237 412h.1 M237 440h.1 M240 313h.1 M242 313h.1 M245 313h.1 M245 314h.1 M247 746h.1 M256 409h.1 M257 409h.1 M257 410h.1 M258 439h.1 M265 324h.1 M267 743h.1 M271 346h.1 M271 348h.1 M271 351h.1 M273 366h.1 M273 368h.1 M273 371h.1 M273 443h.1 M275 386h.1 M275 388h.1 M275 392h.1 M279 416h.1 M286 738h.1 M288 455h.1 M288 456h.1 M303 721h.1 M303 729h.1 M304 468h.1 M320 717h.1 M321 481h.1 M336 704h.1 M336 705h.1 M337 493h.1 M350 508h.1 M353 695h.1 M354 695h.1 M360 524h.1 M360 675h.1 M361 524h.1 M365 655h.1 M366 544h.1 M370 635h.1 M370 636h.1 M372 564h.1 M374 616h.1 M374 622h.1 M375 616h.1 M377 583h.1 M380 604h.1 M491 448h.1 M492 472h.1 M493 427h.1 M495 407h.1 M495 492h.1 M496 492h.1 M497 387h.1 M498 388h.1 M500 512h.1 M502 370h.1 M503 370h.1 M512 513h.1 M517 514h.1 M519 359h.1 M528 356h.1 M529 515h.1 M537 515h.1 M539 356h.1 M548 352h.1 M558 516h.1 M558 517h.1 M559 352h.1 M568 349h.1 M578 516h.1 M579 349h.1 M587 348h.1 M590 543h.1 M590 545h.1 M590 565h.1 M591 523h.1 M591 524h.1 M598 348h.1 M603 360h.1 M604 515h.1 M614 376h.1 M618 354h.1 M618 558h.1 M621 516h.1 M624 516h.1 M625 394h.1 M632 516h.1 M636 412h.1 M638 554h.1 M639 359h.1 M645 517h.1 M651 413h.1 M652 412h.1 M658 552h.1 M659 363h.1 M660 548h.1 M666 517h.1 M668 402h.1 M677 547h.1 M677 548h.1 M678 368h.1 M678 541h.1 M686 391h.1 M686 518h.1 M693 380h.1 M694 379h.1 M695 538h.1 M704 397h.1 M705 515h.1 M705 524h.1 M707 475h.1 M707 495h.1 M708 445h.1 M710 416h.1 M710 445h.1 M711 416h.1"/>
+</g>
+<g transform="translate(177.2 237.3)"><path d="M0 -20V-71m-8 10 8-10 8 10" stroke="#64eddb" stroke-width="3" fill="none"/><circle r="13" fill="#64eddb" stroke="#0d181e" stroke-width="4"/><circle r="4" fill="#0d181e"/><path d="M0 0L106 38A112.6 112.6 0 0 1 22 110Z" fill="#64eddb" opacity=".11"/><path d="M15 18L72 86m-15 -4 15 4 -1 -15" fill="none" stroke="#64eddb" stroke-width="3"/></g>
+<text x="196" y="183" font-size="17" fill="#64eddb" font-weight="700" >0°</text>
+<text x="200" y="232" font-size="19" fill="#64eddb" font-weight="700" >Player start</text>
+<text x="284" y="324" font-size="18" fill="#64eddb" font-weight="700" >Try 140°</text>
+<g stroke="#b0c5cb" stroke-width="2.5" fill="none"><path d="M690 208v-49m-6 8 6-8 6 8M690 208h48m-8-6 8 6-8 6"/></g><text x="657" y="170" font-size="16" fill="#aec1c9" font-weight="700" >+X</text>
+<text x="726" y="232" font-size="16" fill="#aec1c9" font-weight="700" >+Y</text>
+<path d="M581.4 445.2l15 15 -15 15 -15 -15Z" stroke="#0d181e" stroke-width="3" fill="#ff8576"/><rect x="537.4" y="480.2" width="88" height="30" rx="4" fill="#0c161c" fill-opacity=".95"/><text x="581.4" y="501.2" font-size="17" fill="#ff8576" font-weight="700" text-anchor="middle">Spawn 1</text>
+<path d="M231.1 534.3l15 15 -15 15 -15 -15Z" stroke="#0d181e" stroke-width="3" fill="#ff8576"/><rect x="187.1" y="569.3" width="88" height="30" rx="4" fill="#0c161c" fill-opacity=".95"/><text x="231.1" y="590.3" font-size="17" fill="#ff8576" font-weight="700" text-anchor="middle">Spawn 2</text>
+<rect x="377.4" y="515.9" width="24" height="24" fill="#0d181e" stroke="#ffd16b" stroke-width="3"/><text x="389.4" y="533.9" font-size="16" fill="#ffd16b" font-weight="700" text-anchor="middle">0</text>
+<rect x="260.3" y="705.0" width="24" height="24" fill="#0d181e" stroke="#ffd16b" stroke-width="3"/><text x="272.3" y="723.0" font-size="16" fill="#ffd16b" font-weight="700" text-anchor="middle">1</text>
+<rect x="499.0" y="300.2" width="24" height="24" fill="#0d181e" stroke="#ffd16b" stroke-width="3"/><text x="511.0" y="318.2" font-size="16" fill="#ffd16b" font-weight="700" text-anchor="middle">2</text>
+<rect x="667.3" y="413.6" width="24" height="24" fill="#0d181e" stroke="#ffd16b" stroke-width="3" stroke-dasharray="5 4"/><text x="679.3" y="431.6" font-size="16" fill="#ffd16b" font-weight="700" text-anchor="middle">3</text>
+<rect x="621.3" y="374.6" width="116" height="30" rx="4" fill="#0c161c" fill-opacity=".95"/><text x="679.3" y="395.6" font-size="17" fill="#ffd16b" font-weight="700" text-anchor="middle">Excluded</text>
+<path d="M596 748v9h110v-9m-55 1v8" fill="none" stroke="#dbe6e9" stroke-width="3"/><text x="651" y="738" font-size="17" fill="#edf6fa" font-weight="700" text-anchor="middle">20 m</text>
+<text x="819" y="146" font-size="15" fill="#64eddb" font-weight="700" letter-spacing="2.2">FIRST CONTACT</text>
+<path d="M829 180l9 9 -9 9 -9 -9Z" fill="#ff8576"/><text x="852" y="196" font-size="21" fill="#edf6fa" font-weight="600" >Spawn 1</text>
+<text x="1141" y="196" font-size="21" fill="#edf6fa" font-weight="700" text-anchor="end">84 m</text>
+<path d="M829 220l9 9 -9 9 -9 -9Z" fill="#ff8576"/><text x="852" y="236" font-size="21" fill="#edf6fa" font-weight="600" >Spawn 2</text>
+<text x="1141" y="236" font-size="21" fill="#edf6fa" font-weight="700" text-anchor="end">58 m</text>
+<text x="819" y="275" font-size="18" fill="#aec1c9" font-weight="500" >At 0° both spawns are behind you.</text>
+<text x="819" y="302" font-size="18" fill="#aec1c9" font-weight="500" >Try facing their midpoint. Measure</text>
+<text x="819" y="329" font-size="18" fill="#aec1c9" font-weight="500" >how long it takes to spot a zombie.</text>
+<path stroke="#344b55" d="M819 363h321M819 614h321"/><text x="819" y="404" font-size="15" fill="#ffd16b" font-weight="700" letter-spacing="2.2">AMMO CRATES</text>
+<rect x="821" y="430" width="36" height="36" fill="#0d181e" stroke="#ffd16b" stroke-width="2.5"/><text x="839" y="455" font-size="20" fill="#ffd16b" font-weight="700" text-anchor="middle">0</text>
+<rect x="879" y="430" width="36" height="36" fill="#0d181e" stroke="#ffd16b" stroke-width="2.5"/><text x="897" y="455" font-size="20" fill="#ffd16b" font-weight="700" text-anchor="middle">1</text>
+<rect x="937" y="430" width="36" height="36" fill="#0d181e" stroke="#ffd16b" stroke-width="2.5"/><text x="955" y="455" font-size="20" fill="#ffd16b" font-weight="700" text-anchor="middle">2</text>
+<rect x="995" y="430" width="36" height="36" fill="#0d181e" stroke="#ffd16b" stroke-width="2.5" stroke-dasharray="6 5"/><text x="1013" y="455" font-size="20" fill="#ffd16b" font-weight="700" text-anchor="middle">3</text>
+<text x="819" y="507" font-size="18" fill="#aec1c9" font-weight="500" >Random Integer excludes its upper</text>
+<text x="819" y="534" font-size="18" fill="#aec1c9" font-weight="500" >limit. With Max set to 3, it can only</text>
+<text x="819" y="561" font-size="18" fill="#aec1c9" font-weight="500" >return 0, 1 or 2. Force index 3 once</text>
+<text x="819" y="588" font-size="18" fill="#aec1c9" font-weight="500" >to test the gate location.</text>
+<text x="819" y="654" font-size="15" fill="#aec1c9" font-weight="700" letter-spacing="2.2">READING THE MAP</text>
+<text x="819" y="694" font-size="18" fill="#aec1c9" font-weight="500" >Each grid square spans 10 m. Grey</text>
+<text x="819" y="721" font-size="18" fill="#aec1c9" font-weight="500" >marks show wall, pillar and gate</text>
+<text x="819" y="748" font-size="18" fill="#aec1c9" font-weight="500" >origins. Distances from the player</text>
+<text x="819" y="775" font-size="18" fill="#aec1c9" font-weight="500" >are measured in a straight line.</text>
+<text x="60" y="817" font-size="15" fill="#8caaaf" font-weight="500" >Top view  /  Positions from CastleLand and ZombieGamemode  /  Terrain and collision omitted</text>
+</svg>
